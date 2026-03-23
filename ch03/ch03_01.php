@@ -27,12 +27,13 @@ elseif ($dt > 12 && $dt <= 18) {
         <tr>
             <td>現在server時間:</td>
             <td><?= date("F j,Y,g:i A") ?></td>
+            
         </tr>
         <tr>
-            <td colspan="2">
+            <td colspan="1">
                 <h1><?= $strDT."안녕하세요!!" ?></h1> </td></tr>
     <tr>
-        <td colspan="1">
+        <td colspan="2">
             <img src="<?= $img ?>" width="400">
             </td>
     </tr>    
